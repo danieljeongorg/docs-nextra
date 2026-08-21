@@ -1,0 +1,115 @@
+---
+title: "Discord Integration Bots: Kajabi, Telegram, Scheduler & More"
+description: "Kajabi Sync, Disgram, Scheduler, and React Notify connect Discord to your external stack — eliminating manual access management and sync gaps."
+---
+
+# Discord Integration Bots: Kajabi, Telegram, Scheduler & More
+
+Integration bots connect your Discord server to the other tools in your stack — eliminating manual access management, cross-platform communication gaps, and repetitive posting tasks. Each bot below was built because a real client hit a real operational wall.
+
+## Kajabi Sync
+
+Kajabi Sync listens for Kajabi webhooks. The moment a course purchase fires, it matches the buyer's email to their Discord account and grants the appropriate role — instantly, without any manual action. When a subscription lapses or is cancelled, the role is revoked automatically.
+
+<CardGroup cols={2}>
+  <Card title="Kajabi Webhook Integration" icon="fa-duotone fa-webhook">
+    Fires on purchase, subscription renewal, and cancellation events from Kajabi.
+  </Card>
+  <Card title="Email Matching" icon="fa-duotone fa-envelope">
+    Matches the Kajabi purchase email to the corresponding Discord account.
+  </Card>
+  <Card title="Auto Role Grant and Revoke" icon="fa-duotone fa-rotate">
+    Roles are granted on purchase and revoked on cancellation — no manual management.
+  </Card>
+  <Card title="Access Logging" icon="fa-duotone fa-list-check">
+    Every grant and revoke is logged with timestamp and event type.
+  </Card>
+</CardGroup>
+
+**Use case:** Course creators running cohorts or subscriptions on Kajabi with a companion Discord community — students get access the moment they pay, and lose it the moment they cancel.
+
+---
+
+## Disgram
+
+Disgram syncs messages bidirectionally between Discord and Telegram. Messages sent in a mapped Discord channel appear in the linked Telegram group — and vice versa. Edits and deletes mirror across platforms. Author identity is preserved on both sides.
+
+Originally built because half of some teams live on Telegram and half on Discord, and important context was dying in whichever app you weren't checking. Disgram eliminates the platform divide.
+
+<CardGroup cols={3}>
+  <Card title="Bidirectional Sync" icon="fa-duotone fa-arrows-left-right">
+    Messages flow both ways — Discord to Telegram and Telegram to Discord.
+  </Card>
+  <Card title="Edit and Delete Mirroring" icon="fa-duotone fa-pen-to-square">
+    Edits and deletes on either platform are reflected on the other in real time.
+  </Card>
+  <Card title="Identity Preserved" icon="fa-duotone fa-id-card">
+    Author names are carried across platforms — messages don't appear as coming from a bot.
+  </Card>
+</CardGroup>
+
+**Use case:** Cross-platform teams, communities split between Discord and Telegram, and any situation where a single source of truth matters but platform preference varies.
+
+---
+
+## Scheduler
+
+Scheduler lets you write a message once, pick the channels and servers it should go to, set a repeat rule, and walk away. Posts go out on the dot. Every send is logged. Multi-server broadcasting is supported.
+
+<CardGroup cols={3}>
+  <Card title="Multi-Server Scheduling" icon="fa-duotone fa-server">
+    Broadcast to multiple servers simultaneously from a single scheduled message.
+  </Card>
+  <Card title="Cron-Style Repeat Rules" icon="fa-duotone fa-clock-rotate-left">
+    Set daily, weekly, or custom repeat schedules — Scheduler handles the rest.
+  </Card>
+  <Card title="Send Logs" icon="fa-duotone fa-rectangle-list">
+    Every post is logged with channel, server, and timestamp — full delivery record.
+  </Card>
+</CardGroup>
+
+**Use case:** Teams managing multiple servers, weekly recurring announcements, and product update broadcasts where consistency and timing matter.
+
+---
+
+## React Notify
+
+React Notify maps a custom emoji to a DM recipient. When that emoji gets added to any message — anywhere in the server — React Notify sends the full message context to the configured person via DM.
+
+Originally built so founders could be tapped on important messages without being @-mentioned everywhere. A team member reacts with the right emoji, and the founder gets the message in their DMs — quietly, with full context.
+
+<CardGroup cols={3}>
+  <Card title="Per-Emoji Recipient Mapping" icon="fa-duotone fa-face-smile">
+    Each custom emoji maps to a specific DM recipient — configure as many as you need.
+  </Card>
+  <Card title="Cross-Channel" icon="fa-duotone fa-arrows-split-up-and-left">
+    Works across every channel in the server — no channel scoping required.
+  </Card>
+  <Card title="DM with Full Message Context" icon="fa-duotone fa-message">
+    The recipient receives the original message, channel, author, and timestamp — everything needed to act on it.
+  </Card>
+</CardGroup>
+
+**Use case:** Founders who want visibility into specific conversations without notification overload, and team leads who need a quiet tap-on-the-shoulder for high-priority messages.
+
+---
+
+## RemindBot
+
+RemindBot keeps support tickets from going cold. It fires automatic 24-hour reminders on inactive tickets, auto-closes threads that receive no response, and leaves a one-click reopen button so members can revive a ticket without starting over. Reminder and close behavior can be tuned per channel.
+
+**Use case:** Support servers and client communities where open tickets pile up — RemindBot enforces a close cadence without requiring a human to babysit every thread.
+
+---
+
+<Note>
+  Need an integration that isn't listed here? Bring the use case. Most integration bots are scoped and shipped in 2–3 weeks — if the API exists, the bot can probably be built.
+</Note>
+
+---
+
+## Get Started
+
+<Card title="Book a Consultation" icon="fa-duotone fa-calendar" href="https://danieljeongllc.com/booking-page-official-8185">
+  Describe the integration gap you're trying to close — Kajabi, Telegram, multi-server posting, or something else entirely. Bring the use case and we'll scope it.
+</Card>

@@ -1,0 +1,67 @@
+---
+title: "Discord Verification Bot: Gate Channels by Customer Email"
+description: "Registration Verifier checks new members against your customer list, sends a one-time 6-digit code, and grants premium roles only on verified match."
+---
+
+# Discord Verification Bot: Gate Channels by Customer Email
+
+Premium Discord channels get flooded by alts and scrapers when access isn't properly gated. The Registration Verifier bot solves this by matching members against your actual customer or subscriber list before granting any premium access. If the email doesn't match, the role doesn't get assigned — full stop.
+
+## Registration Verifier
+
+Registration Verifier runs a four-step verification flow that connects your Discord server directly to your customer data. Members can't fake it, share it, or bypass it.
+
+<Steps>
+  <Step title="Member submits their email">
+    The member types `/verify` in the designated channel and enters their email address.
+  </Step>
+  <Step title="Bot checks against your customer list">
+    Registration Verifier compares the submitted email against your customer, subscriber, or enrollment list in real time.
+  </Step>
+  <Step title="One-time code delivered via DM">
+    If the email matches, the bot sends a unique 6-digit verification code to the member's Discord DMs. The code expires in 10 minutes.
+  </Step>
+  <Step title="Member enters the code">
+    The member submits the code in the verification channel. On success, their role is granted and premium channels unlock instantly.
+  </Step>
+</Steps>
+
+**Example:** A course creator's Discord server — only paying members clear verification and reach the private cohort channels. Free trial users stay in general channels until they convert.
+
+<CardGroup cols={2}>
+  <Card title="Email Gating" icon="fa-duotone fa-envelope-open">
+    Access is contingent on a verified email match — no email, no entry.
+  </Card>
+  <Card title="Customer-List Matching" icon="fa-duotone fa-database">
+    Checks against your actual customer or subscriber data, not a self-reported form.
+  </Card>
+  <Card title="One-Time Code via DM" icon="fa-duotone fa-key">
+    Time-limited 6-digit code delivered to DMs — unguessable and non-transferable.
+  </Card>
+  <Card title="Auto Role Grant on Success" icon="fa-duotone fa-circle-check">
+    Successful verification triggers role assignment immediately, no mod action required.
+  </Card>
+</CardGroup>
+
+---
+
+## Use Cases
+
+- **SaaS product communities** — only paying subscribers access the premium support and power-user channels
+- **Course and cohort servers** — match new members against your enrollment list at the door
+- **Membership communities** — subscription-gated or token-gated access with automatic revocation on lapse
+- **Any server where "sign up and join" isn't enough proof of legitimacy** — if you've had issues with alts, scrapers, or unauthorized access, this is the fix
+
+---
+
+<Tip>
+  Registration Verifier pairs well with Kajabi Sync for course creators — Kajabi Sync grants the role on purchase, and Registration Verifier handles re-verification and ongoing access control. If you're on Kajabi or a similar platform, mention both bots in the same consultation to scope an end-to-end access flow.
+</Tip>
+
+---
+
+## Get Started
+
+<Card title="Book a Consultation" icon="fa-duotone fa-calendar" href="https://danieljeongllc.com/booking-page-official-8185">
+  Scope your verification flow — including your customer list format, verification channel setup, and any CRM or platform integrations.
+</Card>

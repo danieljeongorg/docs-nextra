@@ -1,0 +1,15 @@
+export default {
+  '--overview': { type: 'separator', title: 'Bot Overview' },
+  overview: 'Overview',
+  'how-bots-work': 'How Bots Work',
+  '--catalog': { type: 'separator', title: 'Bot Catalog' },
+  'ai-support': 'AI Support',
+  'role-automation': 'Role Automation',
+  'onboarding-verification': 'Onboarding & Verification',
+  'analytics-logging': 'Analytics & Logging',
+  'engagement-gamification': 'Engagement & Gamification',
+  integrations: 'Integrations',
+  '--working': { type: 'separator', title: 'Working With Us' },
+  'custom-bot-process': 'Bot Process',
+  pricing: 'Bot Pricing',
+}

@@ -1,0 +1,79 @@
+---
+title: "Discord Analytics & Logging Bots: Activity Logger + A Logger"
+description: "Activity Logger posts daily server health reports with DAU, top channels, and retention. A Logger tracks every admin command in a read-only audit trail."
+---
+
+# Discord Analytics & Logging Bots: Activity Logger + A Logger
+
+Two of the most common gaps in Discord operations: no visibility into server health over time, and no audit trail for mod actions. Activity Logger and A Logger solve both — giving you trend data and accountability in the same stack.
+
+## Activity Logger
+
+Activity Logger posts a clean daily server health report to a designated channel. You get a snapshot of what happened in your server in the last 24 hours — no pulling data manually, no guessing.
+
+**Metrics included in every daily report:**
+
+<CardGroup cols={2}>
+  <Card title="DAU / WAU / MAU" icon="fa-duotone fa-users">
+    Daily, weekly, and monthly active user counts — the core retention signal.
+  </Card>
+  <Card title="Message Volume" icon="fa-duotone fa-message">
+    Total messages sent across the server, broken down by channel.
+  </Card>
+  <Card title="New Joins" icon="fa-duotone fa-user-plus">
+    New member count for the day, with join source if attribution is configured.
+  </Card>
+  <Card title="Top Active Channels" icon="fa-duotone fa-arrow-trend-up">
+    The channels driving the most engagement — where your community is actually talking.
+  </Card>
+  <Card title="Coldest Channels" icon="fa-duotone fa-arrow-trend-down">
+    Channels with low or no activity — useful for pruning dead real estate from your server.
+  </Card>
+  <Card title="7-Day Retention Rate" icon="fa-duotone fa-chart-line">
+    What percentage of members who joined 7 days ago are still active — your earliest churn signal.
+  </Card>
+</CardGroup>
+
+All reports include a **full CSV export** posted to the designated channel, ready for import into any reporting tool.
+
+**Use case:** Founders and community managers who want real numbers — not vibes-based guesses about whether engagement is actually improving week over week.
+
+---
+
+## A Logger
+
+A Logger watches every admin command — anything starting with `$` — and writes a structured log entry to a read-only audit channel. Every entry captures the actor, the target, the reason, and the timestamp.
+
+Originally built because clients asked for an accountability layer and there wasn't one. Now it's standard on every server with a mod team.
+
+<CardGroup cols={3}>
+  <Card title="Admin Command Tracking" icon="fa-duotone fa-terminal">
+    Every `$` command is captured — bans, kicks, mutes, role changes, and custom mod commands.
+  </Card>
+  <Card title="Read-Only Audit Trail" icon="fa-duotone fa-lock">
+    Logs post to a channel that mods can read but not edit — the record is clean.
+  </Card>
+  <Card title="CSV Export" icon="fa-duotone fa-file-csv">
+    Export the full audit log at any time for incident review or client reporting.
+  </Card>
+</CardGroup>
+
+**Use case:** Any server with a mod team — accountability for mod actions, clean incident review, and client-ready reporting when you're managing a community on someone else's behalf.
+
+---
+
+## Why Logging Matters
+
+Running a community without data is guessing. Running a community with a mod team and no audit trail is a liability.
+
+Monthly reporting for management clients depends on real data. A Logger provides the accountability layer — you can show exactly what actions were taken, by whom, and when. Activity Logger provides the trend data — you can show whether the server is growing, retaining, or quietly declining.
+
+Together, they give you a complete picture of what's actually happening in your server — and the documentation to back it up.
+
+---
+
+## Get Started
+
+<Card title="Book a Consultation" icon="fa-duotone fa-calendar" href="https://danieljeongllc.com/booking-page-official-8185">
+  Scope your analytics and logging setup — including report cadence, audit channel configuration, and any reporting integrations.
+</Card>
